@@ -1,4 +1,4 @@
-module github.com/HarjeetSingh-13/raylib
+module github.com/HarjeetSingh-13/ping-pong
 
 go 1.22.2
 
